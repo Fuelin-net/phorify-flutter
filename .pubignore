@@ -1,0 +1,6 @@
+scripts/
+.fvm/
+.fvmrc
+**/.DS_Store
+example/build/
+**/build/
